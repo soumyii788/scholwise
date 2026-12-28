@@ -102,7 +102,7 @@ cd ../frontend
 npm install
 ```
 
-## Environment Variables
+#Environment Variables
 
 Copy the example and fill in real values (never commit `.env`):
 
