@@ -1,6 +1,6 @@
 # Scholarwise — AI Study Planner
 
-Scholarwise helps college students answer one question every day:
+Scholarwise helps college students answer one question every day-
 
 > **"What should I study today, how much time should I spend on it, and what should I revise?"**
 
